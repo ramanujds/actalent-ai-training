@@ -22,7 +22,13 @@ yours.
 
 **Goal:** 4 to 6 boxes, from what the user does to what the app does.
 
-**Expect:** something like `Customer complains -> Agent reads it -> Agent decides refund -> Refund paid`.
+**Expect:** something like this, for a food delivery app before any AI:
+
+```mermaid
+flowchart LR
+    A["Customer complains"] --> B["Agent reads it"] --> C["Agent decides the refund"] --> D["Refund paid"]
+```
+
 
 **Check:** every box has a verb ("check", "send", "pay"), not a team name.
 

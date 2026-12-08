@@ -11,6 +11,14 @@ need one for their AI Makeover homework.
 agents read each one and decide the refund. The company wants an AI to read the complaint and propose the refund, so
 small refunds are paid automatically.
 
+```mermaid
+flowchart LR
+    C["2 lakh complaints a day"] --> AI["AI refund helper<br/>proposes a refund"]
+    AI --> S{"Small refund?"}
+    S -->|"yes"| P["Paid automatically"]
+    S -->|"no"| A["Support agent decides"]
+```
+
 **What makes it tricky:**
 
 - Customers write messily: angry, sarcastic, in Hinglish, with several prices in one message.
@@ -40,6 +48,15 @@ and no refund is ever bigger than the order total.
 
 **The situation:** a mid-size bank's support inbox gets 8,000 emails a day. An AI reads each email and sends it to the
 right team: cards, loans, accounts or fraud. Fraud emails must be answered within 1 hour; the others within 48 hours.
+
+```mermaid
+flowchart LR
+    E["8,000 emails a day"] --> AI["AI picks a team"]
+    AI --> C["Cards"]
+    AI --> L["Loans"]
+    AI --> AC["Accounts"]
+    AI --> F["Fraud<br/>answer within 1 hour"]
+```
 
 **What makes it tricky:**
 

@@ -24,6 +24,13 @@ No AI background needed. We explain every new word as we go.
 | L1 Foundation | M1 to M5 | 16 | Explain how an AI model answers, choose a model, write a prompt that works every time, get clean JSON out of it, and sketch an AI app's design |
 | L2 Practitioner | M6 to M12 | 24 | Build an app that answers questions from your own documents and shows its sources, then test it, attack it and make it safer |
 
+```mermaid
+flowchart LR
+    L1["L1 Foundation<br/>9-12 Dec"] --> G1["Gate 1<br/>16 Dec"]
+    G1 --> L2["L2 Practitioner<br/>19-26 Dec"]
+    L2 --> G2["Gate 2<br/>28 Dec"]
+```
+
 Agents, MCP and fine-tuning come later, in L3 and L4.
 
 ## Schedule (IST)

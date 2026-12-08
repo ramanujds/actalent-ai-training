@@ -13,6 +13,16 @@
 `assertEquals` fails on an AI even when the AI's facts are right. Instead, we test the AI like an exam: **questions
 with known answers, several runs each, and a pass mark.** This is called an **evaluation**.
 
+```mermaid
+flowchart LR
+    A["4 messages with<br/>known answers"] --> B["Send each one<br/>3 times"]
+    B --> C["Mark each reply<br/>checks.py"]
+    C --> D["Pass rate"]
+    D --> E{"At least the<br/>pass mark?"}
+    E -->|"yes"| F["Release"]
+    E -->|"no"| G["Stop the release<br/>exit code 1"]
+```
+
 It tests the refund helper from [example 01](../01-same-message-seven-answers/). Keep the two folders side by side.
 
 ## How to run it

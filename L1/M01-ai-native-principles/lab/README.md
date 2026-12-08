@@ -16,6 +16,16 @@ rule in code** that keeps users safe when it does.
 **You're done when** your one-page [AI Makeover sheet](template.md) has all three answers, and your rule is something
 a developer could write as an `if` statement.
 
+Every makeover has the same shape:
+
+```mermaid
+flowchart LR
+    U["What the user does"] --> AI["The AI<br/>reads something, produces something"]
+    AI --> R{"Your rule in code<br/>works even if the AI is wrong"}
+    R -->|"safe"| A["The app acts"]
+    R -->|"not safe"| P["Blocked, or sent to a person"]
+```
+
 ## Time box
 
 - 10 minutes in class: pick the app and decide where the AI goes.

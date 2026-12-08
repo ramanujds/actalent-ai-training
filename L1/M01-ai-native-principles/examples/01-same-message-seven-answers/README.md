@@ -22,6 +22,16 @@ fills in five fields, so the refund can be paid without a person:
 { "order_id": "TR-48213", "issue": "missing_item", "item": "Paneer Tikka", "refund_amount": 280, "mood": "polite" }
 ```
 
+How the refund helper works:
+
+```mermaid
+flowchart LR
+    M["Customer message"] --> P["Prompt<br/>prompts.py"]
+    P --> L["LLM<br/>llama3.1:8b or an OpenAI model"]
+    L --> R["Reply<br/>should be pure JSON"]
+    R --> S["Refund service<br/>pays the money"]
+```
+
 Tiffin Rocket's refund rule is simple: **refund the price of anything missing or wrong**. Late or cold food gets an
 apology coupon, not money back.
 
