@@ -1,0 +1,60 @@
+{
+  "recorded_at": "2026-12-08T18:17:45+00:00",
+  "task": "refund",
+  "input": "B-angry-customer",
+  "provider": "ollama",
+  "model": "llama3.1:8b",
+  "temperature": 0.0,
+  "prompt": "You are the refund helper for Tiffin Rocket, a food delivery app.\nRead the customer message and return JSON with these fields:\norder_id, issue, item, refund_amount, mood.\n\nCustomer message:\nWow. Just wow.\n\nOrdered at 8:10 pm, food came at 9:40. NINETY minutes. The chicken biryani (Rs 349)\nwas ice cold and the Coke (Rs 60) never showed up at all. I paid Rs 489 including the\nRs 80 delivery fee. Third time this month!!\n\nOrder number is 50217 or 50271, I don't remember, you can check.\n\nGreat service as always :)\n",
+  "runs": [
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5959,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5812,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5858,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5938,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5905,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5782,
+      "input_tokens": 148,
+      "output_tokens": 137
+    },
+    {
+      "text": "Here is the JSON response with the required fields:\n\n```\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 449, // Rs 489 - Rs 60 (missing Coke) - Rs 80 (delivery fee)\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the order ID is 50217, but the customer mentioned they couldn't remember. If you need to verify the order ID, you can do so and update the response accordingly.",
+      "model": "llama3.1:8b",
+      "latency_ms": 5885,
+      "input_tokens": 148,
+      "output_tokens": 137
+    }
+  ]
+}

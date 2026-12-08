@@ -1,0 +1,16 @@
+# Instructor-only material: notes, run sheets, activity keys, demo walkthroughs, answer keys.
+# Every module keeps these in its own instructor/ folder.
+**/instructor/
+
+# Trainer's planning documents and AI assistant configuration
+CLAUDE.md
+.claude/
+L1 Session Plans – AI and Intelligent Systems.md
+AI and Intelligent Systems.pdf
+
+# Secrets and local environments
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

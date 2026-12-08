@@ -1,0 +1,12 @@
+[project]
+name = "m1-ex01-same-message-seven-answers"
+version = "0.1.0"
+description = "M1 example 01: the same customer message through an LLM seven times, side by side"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40", # only used by the openai provider; ollama and mock use the standard library
+]
+
+[tool.uv]
+package = false

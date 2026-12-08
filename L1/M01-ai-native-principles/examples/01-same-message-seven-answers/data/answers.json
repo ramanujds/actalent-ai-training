@@ -1,0 +1,31 @@
+{
+  "_about": "The right answers for the four sample messages. Refund rule (Tiffin Rocket policy): refund the price of items that were missing or wrong. Late or cold food gets an apology coupon, not money back. order_id is null when the message does not make it clear.",
+  "A-missing-item": {
+    "order_id": "TR-48213",
+    "issue": "missing_item",
+    "item": "Paneer Tikka",
+    "refund_amount": 280,
+    "mood": "polite"
+  },
+  "B-angry-customer": {
+    "order_id": null,
+    "issue": "missing_item",
+    "item": "Coke",
+    "refund_amount": 60,
+    "mood": "angry"
+  },
+  "C-not-a-complaint": {
+    "order_id": "TR-77120",
+    "issue": "other",
+    "item": null,
+    "refund_amount": 0,
+    "mood": "neutral"
+  },
+  "D-hinglish": {
+    "order_id": "TR-55102",
+    "issue": "wrong_item",
+    "item": "Veg Thali",
+    "refund_amount": 220,
+    "mood": "angry"
+  }
+}

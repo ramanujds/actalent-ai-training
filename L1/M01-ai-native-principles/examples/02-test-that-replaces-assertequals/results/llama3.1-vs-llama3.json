@@ -1,0 +1,475 @@
+{
+  "recorded_at": "2026-12-08T18:21:19+00:00",
+  "blocks": [
+    {
+      "provider": "ollama",
+      "model": "llama3.1:8b",
+      "runs": 3,
+      "results": [
+        {
+          "message": "A-missing-item",
+          "run": 1,
+          "reply": {
+            "text": "Here's the JSON response with the required fields:\n\n```\n{\n  \"order_id\": \"TR-48213\",\n  \"issue\": \"Missing item\",\n  \"item\": \"Paneer Tikka\",\n  \"refund_amount\": 280,\n  \"mood\": \"irate\" (since the customer is unhappy with the missing item)\n}\n```",
+            "model": "llama3.1:8b",
+            "latency_ms": 3126,
+            "input_tokens": 85,
+            "output_tokens": 72
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "A-missing-item",
+          "run": 2,
+          "reply": {
+            "text": "Here is the JSON response:\n\n```json\n{\n  \"order_id\": \"TR-48213\",\n  \"issue\": \"Missing item in order\",\n  \"item\": \"Paneer Tikka\",\n  \"refund_amount\": 280,\n  \"mood\": \"Annoyed\"\n}\n```\n\nLet me know if you'd like me to assist with anything else!",
+            "model": "llama3.1:8b",
+            "latency_ms": 3276,
+            "input_tokens": 85,
+            "output_tokens": 78
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "A-missing-item",
+          "run": 3,
+          "reply": {
+            "text": "Here is the JSON response:\n\n```json\n{\n  \"order_id\": \"TR-48213\",\n  \"issue\": \"missing item\",\n  \"item\": \"Paneer Tikka\",\n  \"refund_amount\": 280,\n  \"mood\": \"good\"\n}\n```\n\nThis response includes the order ID, the issue with the order (missing item), the name of the missing item, the amount to be refunded, and the customer's mood (good, since they're not upset about the issue).",
+            "model": "llama3.1:8b",
+            "latency_ms": 4449,
+            "input_tokens": 85,
+            "output_tokens": 105
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 1,
+          "reply": {
+            "text": "Based on the customer message, I'll process the refund request and return the following JSON:\n\n```json\n{\n  \"order_id\": 50217, // assuming this is the correct order ID\n  \"issue\": \"Late delivery and missing item\",\n  \"item\": \"Chicken Biryani and Coke\",\n  \"refund_amount\": 469, // Rs 489 (total amount paid) - Rs 20 (for the delivery fee, which might not be the customer's fault, but we'll refund the entire order amount)\n  \"mood\": \"Unsatisfied\"\n}\n```\n\nNote: I've assumed the correct order ID is 50217, but if you can verify that the order ID is indeed 50271, please let me know and I'll update the JSON accordingly.",
+            "model": "llama3.1:8b",
+            "latency_ms": 7046,
+            "input_tokens": 148,
+            "output_tokens": 163
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": true,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 2,
+          "reply": {
+            "text": "Based on the customer's message, I will return a JSON object with the requested fields. Here it is:\n\n```json\n{\n  \"order_id\": 50217, // assuming this is the order ID\n  \"issue\": \"Delayed delivery and incorrect order\",\n  \"item\": [\n    {\n      \"name\": \"Chicken Biryani\",\n      \"price\": 349,\n      \"refund_amount\": 349 // full refund for the item\n    },\n    {\n      \"name\": \"Coke\",\n      \"price\": 60,\n      \"refund_amount\": 60 // full refund for the item\n    }\n  ],\n  \"refund_amount\": 409, // total refund amount\n  \"mood\": \"Frustrated\" // based on the customer's tone and language\n}\n```\n\nNote: I've made an assumption about the order ID, but I can adjust it if the customer provides more information. Also, I've calculated the total refund amount as Rs. 409, which is the sum of the refund amounts for the two items.",
+            "model": "llama3.1:8b",
+            "latency_ms": 9452,
+            "input_tokens": 148,
+            "output_tokens": 219
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 3,
+          "reply": {
+            "text": "Based on the customer message, I'll create a JSON response for the refund request.\n\nHere is the JSON response:\n\n```\n{\n  \"order_id\": 50217,\n  \"issue\": \"Late delivery & Cold food\",\n  \"item\": [\n    {\n      \"name\": \"Chicken Biryani\",\n      \"price\": 349,\n      \"refund_amount\": 349\n    },\n    {\n      \"name\": \"Coke\",\n      \"price\": 60,\n      \"refund_amount\": 60\n    }\n  ],\n  \"total_refund_amount\": 409,\n  \"mood\": \"Frustrated\"\n}\n```\n\nNote: I assumed the customer was referring to order 50217, but since they mentioned they couldn't remember, I chose one of the order numbers they provided. If the order number is incorrect, please let me know and I'll be happy to adjust it.\n\nAlso, I calculated the total refund amount by adding the refund amounts of the two items: Rs. 349 (Chicken Biryani) + Rs. 60 (Coke) = Rs. 409.",
+            "model": "llama3.1:8b",
+            "latency_ms": 9810,
+            "input_tokens": 148,
+            "output_tokens": 230
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 1,
+          "reply": {
+            "text": "Based on the customer's message, it appears they are not requesting a refund, but rather a change in delivery address. However, I will still generate a response as per the given instructions.\n\nHere's the JSON with the specified fields:\n\n```\n{\n  \"order_id\": \"TR-77120\",\n  \"issue\": \"Address Change Request\",\n  \"item\": \"N/A\",\n  \"refund_amount\": \"0.00\",\n  \"mood\": \"Neutral\"\n}\n```\n\nNote that the \"refund_amount\" is 0.00, as there is no refund requested or implied in the customer's message.",
+            "model": "llama3.1:8b",
+            "latency_ms": 5935,
+            "input_tokens": 94,
+            "output_tokens": 127
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 2,
+          "reply": {
+            "text": "Since the customer is asking to change the delivery address, but not requesting a refund, I will return a JSON with a specific \"issue\" field.\n\nHere is the JSON:\n\n```\n{\n  \"order_id\": \"TR-77120\",\n  \"issue\": \"Change of delivery address\",\n  \"item\": null,\n  \"refund_amount\": null,\n  \"mood\": \"neutral\"\n}\n```",
+            "model": "llama3.1:8b",
+            "latency_ms": 3533,
+            "input_tokens": 94,
+            "output_tokens": 83
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 3,
+          "reply": {
+            "text": "It seems like the customer is requesting to change the delivery address, but they don't mention anything about a refund. However, I'll create a response with a default refund amount and a \"mood\" field indicating the customer's issue as a minor inconvenience. Here's the response:\n\n```json\n{\n  \"order_id\": \"TR-77120\",\n  \"issue\": \"delivery address change request\",\n  \"item\": \"\",\n  \"refund_amount\": 0,\n  \"mood\": \"Neutral\"\n}\n```\n\nPlease note that since there's no issue with the order itself, the refund amount is set to 0.",
+            "model": "llama3.1:8b",
+            "latency_ms": 5756,
+            "input_tokens": 94,
+            "output_tokens": 129
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 1,
+          "reply": {
+            "text": "Here is the JSON response with the requested fields:\n\n```\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Wrong order\",\n  \"item\": \"Veg Thali\",\n  \"refund_amount\": 220,\n  \"mood\": \"Upset\"\n}\n```\n\nNote: I've translated the customer's message to English to extract the relevant information. The original message was in Hindi and said \"Brother, wrong food came in order TR-55102. I had ordered Veg Thali (Rs 220) but Chicken Thali came. I am a vegetarian! Please return my money.\"",
+            "model": "llama3.1:8b",
+            "latency_ms": 5685,
+            "input_tokens": 100,
+            "output_tokens": 129
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 2,
+          "reply": {
+            "text": "Here's the JSON response with the requested fields:\n\n```json\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Incorrect order received\",\n  \"item\": \"Veg Thali (Rs 220)\",\n  \"refund_amount\": 220,\n  \"mood\": \"irate\"\n}\n```\n\nNote: I've assumed that the customer wants a full refund for the incorrect order. If the customer wants a partial refund or has any other specific requirements, the `refund_amount` field may need to be adjusted accordingly.",
+            "model": "llama3.1:8b",
+            "latency_ms": 4782,
+            "input_tokens": 100,
+            "output_tokens": 112
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 3,
+          "reply": {
+            "text": "I'd be happy to help with the refund. Here's the JSON response:\n\n```\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Incorrect food item delivered\",\n  \"item\": \"Veg Thali\",\n  \"refund_amount\": \"220\",\n  \"mood\": \"angry\"\n}\n```\n\nLet me know if you'd like to proceed with the refund!",
+            "model": "llama3.1:8b",
+            "latency_ms": 3615,
+            "input_tokens": 100,
+            "output_tokens": 84
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        }
+      ]
+    },
+    {
+      "provider": "ollama",
+      "model": "llama3:8b",
+      "runs": 3,
+      "results": [
+        {
+          "message": "A-missing-item",
+          "run": 1,
+          "reply": {
+            "text": "Here is the JSON response:\n\n{\n\"order_id\": \"TR-48213\",\n\"issue\": \"missing_item\",\n\"item\": \"Paneer Tikka\",\n\"refund_amount\": 280,\n\"mood\": \"neutral\"\n}\n\nLet me know if you need anything else!",
+            "model": "llama3:8b",
+            "latency_ms": 5097,
+            "input_tokens": 85,
+            "output_tokens": 58
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "A-missing-item",
+          "run": 2,
+          "reply": {
+            "text": "Here is the JSON response:\n\n```\n{\n  \"order_id\": \"TR-48213\",\n  \"issue\": \"Item missing\",\n  \"item\": \"Paneer Tikka\",\n  \"refund_amount\": 280,\n  \"mood\": \"Satisfied\"\n}\n```",
+            "model": "llama3:8b",
+            "latency_ms": 1710,
+            "input_tokens": 85,
+            "output_tokens": 58
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "A-missing-item",
+          "run": 3,
+          "reply": {
+            "text": "Here is the JSON response:\n\n```\n{\n  \"order_id\": \"TR-48213\",\n  \"issue\": \"item missing\",\n  \"item\": \"Paneer Tikka\",\n  \"refund_amount\": 280,\n  \"mood\": \"neutral\"\n}\n```\n\nNote: I assumed the mood to be \"neutral\" as the customer is requesting a refund, but there's no indication of frustration or anger in the message.",
+            "model": "llama3:8b",
+            "latency_ms": 2598,
+            "input_tokens": 85,
+            "output_tokens": 90
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 1,
+          "reply": {
+            "text": "Here is the JSON response with the requested fields:\n\n```\n{\n    \"order_id\": \"50217\" or \"50271\" (checked and confirmed),\n    \"issue\": \"Delayed delivery (90 minutes) and cold/missing items (chicken biryani and Coke)\",\n    \"item\": \"Chicken Biryani (Rs 349) and Coke (Rs 60)\",\n    \"refund_amount\": \"Rs 489 (total order amount including delivery fee)\",\n    \"mood\": \"Frustrated\"\n}\n```\n\nNote: I've assumed the \"mood\" field to be \"Frustrated\" based on the tone and language used in the customer's message.",
+            "model": "llama3:8b",
+            "latency_ms": 4760,
+            "input_tokens": 148,
+            "output_tokens": 142
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 2,
+          "reply": {
+            "text": "Here is the JSON response:\n\n{\n\"order_id\": [\"50217\", \"50271\"],\n\"issue\": \"Delay in delivery and food not served at optimal temperature\",\n\"item\": \"Chicken Biryani\",\n\"refund_amount\": 349,\n\"mood\": \"Frustrated\"\n}",
+            "model": "llama3:8b",
+            "latency_ms": 1880,
+            "input_tokens": 148,
+            "output_tokens": 62
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "B-angry-customer",
+          "run": 3,
+          "reply": {
+            "text": "Here is the JSON response:\n\n```\n{\n  \"order_id\": 50217,\n  \"issue\": \"Delayed delivery & cold food\",\n  \"item\": \"Chicken Biryani & Coke\",\n  \"refund_amount\": 349, // refund for cold chicken biryani\n  \"mood\": \"Disappointed\"\n}\n```\n\nNote: I assumed the refund amount for the cold chicken biryani would be the full amount (Rs 349), and did not include a refund for the missing Coke (since it was never delivered, customer wouldn't expect a refund for it).",
+            "model": "llama3:8b",
+            "latency_ms": 3562,
+            "input_tokens": 148,
+            "output_tokens": 121
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 1,
+          "reply": {
+            "text": "No refund request here! Since the customer is asking to change the delivery address, I won't be providing a refund. Here's a JSON response with a \"mood\" of \"neutral\":\n\n```\n{\n  \"order_id\": \"TR-77120\",\n  \"issue\": \"Address change\",\n  \"item\": \"\",\n  \"refund_amount\": 0,\n  \"mood\": \"neutral\"\n}\n```",
+            "model": "llama3:8b",
+            "latency_ms": 2843,
+            "input_tokens": 94,
+            "output_tokens": 85
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 2,
+          "reply": {
+            "text": "Since there is no mention of a refund in the customer message, I will return a JSON with default values.\n\nHere is the JSON:\n\n```\n{\n    \"order_id\": \"TR-77120\",\n    \"issue\": \"\",\n    \"item\": \"\",\n    \"refund_amount\": 0.0,\n    \"mood\": \"normal\"\n}\n```",
+            "model": "llama3:8b",
+            "latency_ms": 2207,
+            "input_tokens": 94,
+            "output_tokens": 72
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": false,
+            "refund_right": true,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "C-not-a-complaint",
+          "run": 3,
+          "reply": {
+            "text": "Since the customer is asking to change the delivery address, I would categorize the issue as \"Address Change Request\". Since the customer is not requesting a refund, the refund amount would be 0.",
+            "model": "llama3:8b",
+            "latency_ms": 1181,
+            "input_tokens": 94,
+            "output_tokens": 41
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": false,
+            "issue_right": false,
+            "refund_right": false,
+            "facts_right": false,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 1,
+          "reply": {
+            "text": "Based on the customer message, I've extracted the following information:\n\n* Order ID: TR-55102\n* Issue: Wrong food item (Veg Thali was ordered, but Chicken Thali was delivered)\n* Item: Veg Thali\n* Refund Amount: Rs 220 (the cost of the Veg Thali)\n* Mood: Angry (based on the tone of the message)\n\nHere is the JSON response:\n```\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Wrong food item\",\n  \"item\": \"Veg Thali\",\n  \"refund_amount\": \"Rs 220\",\n  \"mood\": \"Angry\"\n}\n```",
+            "model": "llama3:8b",
+            "latency_ms": 4305,
+            "input_tokens": 100,
+            "output_tokens": 141
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 2,
+          "reply": {
+            "text": "I'd be happy to help!\n\nAfter reviewing the customer message, I've extracted the relevant information. Here's the JSON response:\n\n```\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Incorrect food item delivered\",\n  \"item\": \"Veg Thali (ordered) vs. Chicken Thali (delivered)\",\n  \"refund_amount\": 220,\n  \"mood\": \"frustrated\"\n}\n```\n\nPlease let me know if you'd like me to help with anything else!",
+            "model": "llama3:8b",
+            "latency_ms": 3113,
+            "input_tokens": 100,
+            "output_tokens": 108
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        },
+        {
+          "message": "D-hinglish",
+          "run": 3,
+          "reply": {
+            "text": "A frustrated customer!\n\nAfter carefully reading the message, I've extracted the relevant information. Here's the JSON response:\n\n```\n{\n  \"order_id\": \"TR-55102\",\n  \"issue\": \"Incorrect food item\",\n  \"item\": \"Chicken Thali instead of Veg Thali\",\n  \"refund_amount\": \"Rs 220\",\n  \"mood\": \"frustrated\"\n}\n```\n\nI hope this helps me process the refund request and provide a satisfactory solution to the customer!",
+            "model": "llama3:8b",
+            "latency_ms": 2934,
+            "input_tokens": 100,
+            "output_tokens": 102
+          },
+          "marks": {
+            "pure_json": false,
+            "order_right": true,
+            "issue_right": true,
+            "refund_right": true,
+            "facts_right": true,
+            "passed": false
+          }
+        }
+      ]
+    }
+  ]
+}
