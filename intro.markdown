@@ -51,8 +51,8 @@ Agents, MCP and fine-tuning come later, in L3 and L4.
 
 ## How we work
 
-- **One app all week.** In L1 we follow Tiffin Rocket, a food delivery app that wants an AI to handle refund
-  complaints.
+- **Same job, two ways.** We do small everyday jobs with regular code and with AI code, side by side, and see what
+  changes.
 - **Games and demos first, theory second.** You'll see things go wrong before we name them.
 - **We measure, not guess.** Every lab ends with a number, such as "right 9 times out of 10".
 - **No question is too basic.** Every table gets a "What does that mean?" card. Hold it up any time.

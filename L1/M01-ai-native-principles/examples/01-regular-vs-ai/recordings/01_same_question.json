@@ -1,0 +1,134 @@
+{
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive.",
+      "ms": 417
+    },
+    {
+      "answer": "Positive.",
+      "ms": 169
+    },
+    {
+      "answer": "Positive.",
+      "ms": 193
+    },
+    {
+      "answer": "Positive.",
+      "ms": 172
+    },
+    {
+      "answer": "Positive.",
+      "ms": 169
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive.",
+      "ms": 318
+    },
+    {
+      "answer": "Positive.",
+      "ms": 171
+    },
+    {
+      "answer": "Positive.",
+      "ms": 157
+    },
+    {
+      "answer": "Positive.",
+      "ms": 160
+    },
+    {
+      "answer": "Positive.",
+      "ms": 195
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Delivery was late but the food was amazing.": [
+    {
+      "answer": "Positive",
+      "ms": 262
+    },
+    {
+      "answer": "Positive.",
+      "ms": 158
+    },
+    {
+      "answer": "Positive",
+      "ms": 114
+    },
+    {
+      "answer": "Positive.",
+      "ms": 161
+    },
+    {
+      "answer": "Neutral",
+      "ms": 110
+    }
+  ],
+  "llama3.1:8b | temperature 0 | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive.",
+      "ms": 373
+    },
+    {
+      "answer": "Positive.",
+      "ms": 176
+    },
+    {
+      "answer": "Positive.",
+      "ms": 205
+    },
+    {
+      "answer": "Positive.",
+      "ms": 192
+    },
+    {
+      "answer": "Positive.",
+      "ms": 164
+    }
+  ],
+  "llama3.1:8b | temperature 0 | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive.",
+      "ms": 313
+    },
+    {
+      "answer": "Positive.",
+      "ms": 178
+    },
+    {
+      "answer": "Positive.",
+      "ms": 157
+    },
+    {
+      "answer": "Positive.",
+      "ms": 157
+    },
+    {
+      "answer": "Positive.",
+      "ms": 161
+    }
+  ],
+  "llama3.1:8b | temperature 0 | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Delivery was late but the food was amazing.": [
+    {
+      "answer": "Positive.",
+      "ms": 315
+    },
+    {
+      "answer": "Positive.",
+      "ms": 171
+    },
+    {
+      "answer": "Positive.",
+      "ms": 168
+    },
+    {
+      "answer": "Positive.",
+      "ms": 157
+    },
+    {
+      "answer": "Positive.",
+      "ms": 164
+    }
+  ]
+}

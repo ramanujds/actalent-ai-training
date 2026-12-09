@@ -1,0 +1,16 @@
+[project]
+name = "m1-regular-vs-ai"
+version = "0.1.0"
+description = "M1: the same tasks in regular code and in AI code, to see what changes"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40", # only used when LLM_PROVIDER=openai
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+python_files = ["*_test_*.py"]  # so a plain `uv run pytest` finds 03_test_regular.py and 03_test_ai.py

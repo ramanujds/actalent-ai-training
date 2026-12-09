@@ -1,0 +1,394 @@
+{
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive.",
+      "ms": 338
+    },
+    {
+      "answer": "Positive.",
+      "ms": 139
+    },
+    {
+      "answer": "Positive.",
+      "ms": 161
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Worst biryani I have ever had.": [
+    {
+      "answer": "Negative",
+      "ms": 250
+    },
+    {
+      "answer": "Negative.",
+      "ms": 172
+    },
+    {
+      "answer": "Negative.",
+      "ms": 181
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive.",
+      "ms": 348
+    },
+    {
+      "answer": "Positive",
+      "ms": 107
+    },
+    {
+      "answer": "Positive.",
+      "ms": 162
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Great, another cold dinner. Just what I wanted.": [
+    {
+      "answer": "Negative.",
+      "ms": 332
+    },
+    {
+      "answer": "Negative.",
+      "ms": 163
+    },
+    {
+      "answer": "Negative.",
+      "ms": 162
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The rider was rude and the bag was torn.": [
+    {
+      "answer": "Negative.",
+      "ms": 310
+    },
+    {
+      "answer": "Negative.",
+      "ms": 163
+    },
+    {
+      "answer": "Negative.",
+      "ms": 154
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Fresh, tasty and on time. Loved it.": [
+    {
+      "answer": "Positive.",
+      "ms": 307
+    },
+    {
+      "answer": "Positive.",
+      "ms": 194
+    },
+    {
+      "answer": "Positive.",
+      "ms": 152
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I was worried it would be soggy, but it was perfect.": [
+    {
+      "answer": "Positive.",
+      "ms": 308
+    },
+    {
+      "answer": "Positive.",
+      "ms": 155
+    },
+    {
+      "answer": "Positive.",
+      "ms": 161
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Never ordering from here again.": [
+    {
+      "answer": "Negative.",
+      "ms": 320
+    },
+    {
+      "answer": "Negative",
+      "ms": 102
+    },
+    {
+      "answer": "Negative",
+      "ms": 105
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: It could have been hotter, but my kids finished every bite.": [
+    {
+      "answer": "Positive.",
+      "ms": 349
+    },
+    {
+      "answer": "Positive.",
+      "ms": 164
+    },
+    {
+      "answer": "Positive",
+      "ms": 108
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The fries were missing and the burger was cold.": [
+    {
+      "answer": "Negative.",
+      "ms": 299
+    },
+    {
+      "answer": "Negative.",
+      "ms": 181
+    },
+    {
+      "answer": "Negative.",
+      "ms": 148
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive",
+      "ms": 3356
+    },
+    {
+      "answer": "Positive",
+      "ms": 67
+    },
+    {
+      "answer": "Positive",
+      "ms": 64
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Worst biryani I have ever had.": [
+    {
+      "answer": "Negative",
+      "ms": 197
+    },
+    {
+      "answer": "Negative.",
+      "ms": 99
+    },
+    {
+      "answer": "Negative",
+      "ms": 67
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive",
+      "ms": 206
+    },
+    {
+      "answer": "Positive",
+      "ms": 74
+    },
+    {
+      "answer": "Positive",
+      "ms": 73
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Great, another cold dinner. Just what I wanted.": [
+    {
+      "answer": "Negative",
+      "ms": 223
+    },
+    {
+      "answer": "Negative",
+      "ms": 83
+    },
+    {
+      "answer": "Negative.",
+      "ms": 104
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The rider was rude and the bag was torn.": [
+    {
+      "answer": "Negative.",
+      "ms": 265
+    },
+    {
+      "answer": "Negative",
+      "ms": 73
+    },
+    {
+      "answer": "Negative",
+      "ms": 72
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Fresh, tasty and on time. Loved it.": [
+    {
+      "answer": "Positive",
+      "ms": 215
+    },
+    {
+      "answer": "Positive",
+      "ms": 74
+    },
+    {
+      "answer": "Positive",
+      "ms": 71
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I was worried it would be soggy, but it was perfect.": [
+    {
+      "answer": "Positive",
+      "ms": 227
+    },
+    {
+      "answer": "Positive",
+      "ms": 81
+    },
+    {
+      "answer": "Positive",
+      "ms": 92
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Never ordering from here again.": [
+    {
+      "answer": "Negative",
+      "ms": 215
+    },
+    {
+      "answer": "Negative.",
+      "ms": 119
+    },
+    {
+      "answer": "Negative",
+      "ms": 70
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: It could have been hotter, but my kids finished every bite.": [
+    {
+      "answer": "Positive.",
+      "ms": 293
+    },
+    {
+      "answer": "Positive",
+      "ms": 71
+    },
+    {
+      "answer": "Positive",
+      "ms": 70
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The fries were missing and the burger was cold.": [
+    {
+      "answer": "Negative",
+      "ms": 221
+    },
+    {
+      "answer": "Negative",
+      "ms": 71
+    },
+    {
+      "answer": "Negative.",
+      "ms": 108
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Five stars for the packaging, zero for the taste.": [
+    {
+      "answer": "Negative",
+      "ms": 277
+    },
+    {
+      "answer": "Negative.",
+      "ms": 152
+    },
+    {
+      "answer": "Negative.",
+      "ms": 151
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I can't say I didn't enjoy it.": [
+    {
+      "answer": "Negative",
+      "ms": 255
+    },
+    {
+      "answer": "Negative",
+      "ms": 103
+    },
+    {
+      "answer": "Negative.",
+      "ms": 168
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not cold, not late, not wrong. Finally!": [
+    {
+      "answer": "Positive.",
+      "ms": 308
+    },
+    {
+      "answer": "Positive.",
+      "ms": 171
+    },
+    {
+      "answer": "Positive.",
+      "ms": 156
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Wow. Just wow. 45 minutes for a cold samosa.": [
+    {
+      "answer": "Negative.",
+      "ms": 314
+    },
+    {
+      "answer": "Negative.",
+      "ms": 187
+    },
+    {
+      "answer": "Negative.",
+      "ms": 164
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Five stars for the packaging, zero for the taste.": [
+    {
+      "answer": "Negative",
+      "ms": 223
+    },
+    {
+      "answer": "Negative",
+      "ms": 93
+    },
+    {
+      "answer": "Negative",
+      "ms": 71
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I can't say I didn't enjoy it.": [
+    {
+      "answer": "Negative",
+      "ms": 212
+    },
+    {
+      "answer": "Negative",
+      "ms": 69
+    },
+    {
+      "answer": "Negative",
+      "ms": 69
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not cold, not late, not wrong. Finally!": [
+    {
+      "answer": "Positive",
+      "ms": 216
+    },
+    {
+      "answer": "Positive",
+      "ms": 80
+    },
+    {
+      "answer": "Positive",
+      "ms": 77
+    }
+  ],
+  "llama3:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Wow. Just wow. 45 minutes for a cold samosa.": [
+    {
+      "answer": "Positive",
+      "ms": 276
+    },
+    {
+      "answer": "Positive",
+      "ms": 69
+    },
+    {
+      "answer": "Positive",
+      "ms": 70
+    }
+  ]
+}

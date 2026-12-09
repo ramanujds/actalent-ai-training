@@ -16,8 +16,7 @@ L1/
   M01-ai-native-principles/      <- Session 1 starts here: read its README.md
     README.md                    what happens in the session, and how to run everything
     examples/                    small programs the instructor runs in class; you can run them too
-    lab/                         your homework brief and the sheet to fill in
-    walkthroughs/                step-by-step help for the homework
+    walkthroughs/                step-by-step guides to the examples: what to run and what to expect
     use-cases.md                 the apps we talk about
 ```
 

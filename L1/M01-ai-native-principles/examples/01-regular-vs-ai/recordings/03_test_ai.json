@@ -1,0 +1,50 @@
+{
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive",
+      "ms": 294
+    }
+  ],
+  "llama3.1:8b | temperature default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Delivery was late but the food was amazing.": [
+    {
+      "answer": "Positive.",
+      "ms": 302
+    },
+    {
+      "answer": "Positive.",
+      "ms": 134
+    },
+    {
+      "answer": "Positive.",
+      "ms": 131
+    },
+    {
+      "answer": "Mixed",
+      "ms": 89
+    },
+    {
+      "answer": "Positive.",
+      "ms": 131
+    },
+    {
+      "answer": "Neutral.",
+      "ms": 134
+    },
+    {
+      "answer": "Positive.",
+      "ms": 142
+    },
+    {
+      "answer": "Positive.",
+      "ms": 148
+    },
+    {
+      "answer": "Negative",
+      "ms": 107
+    },
+    {
+      "answer": "Positive",
+      "ms": 105
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "llama3.1:8b | temperature default | Get the order id and the amount paid from this customer message. Reply in JSON with the keys order_id and amount.\nMessage: Hi, my order #4521 (1 chicken biryani, Rs 250) never arrived. Please refund.": [
+    {
+      "answer": "Here is the JSON response:\n\n```\n{\n  \"order_id\": \"4521\",\n  \"amount\": \"250\"\n}\n```",
+      "ms": 1605
+    },
+    {
+      "answer": "Here is the reply in JSON format:\n\n```json\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```\n\nNote that I've converted the order ID and amount to numbers, as the original message contains these values in their string format.",
+      "ms": 3109
+    },
+    {
+      "answer": "Here is the response in JSON format:\n\n```json\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```\n\nI extracted the order number and amount mentioned in the customer message.",
+      "ms": 2520
+    },
+    {
+      "answer": "Here is the reply in JSON format:\n\n```json\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```",
+      "ms": 1675
+    },
+    {
+      "answer": "Here is the JSON response:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```",
+      "ms": 1508
+    }
+  ],
+  "llama3.1:8b | temperature default | Get the order id and the amount paid from this customer message. Reply in JSON with the keys order_id and amount.\nMessage: Order number 4521 - I paid two hundred and fifty rupees for a biryani that never came!!": [
+    {
+      "answer": "Here is the JSON response with the order ID and amount paid:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```",
+      "ms": 1995
+    },
+    {
+      "answer": "Here is the response in JSON format:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```",
+      "ms": 1607
+    },
+    {
+      "answer": "Here is the JSON response with the extracted data:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```\n\nI extracted the order id from the phrase \"Order number 4521\" and the amount from the phrase \"two hundred and fifty rupees\".",
+      "ms": 3464
+    },
+    {
+      "answer": "Here is the JSON response with the order ID and amount paid:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```",
+      "ms": 1896
+    },
+    {
+      "answer": "Here is the reply in JSON format:\n\n```\n{\n  \"order_id\": 4521,\n  \"amount\": 250\n}\n```\n\nNote: The amount is assumed to be in rupees as per the customer's message. If the amount is supposed to be in a different currency, please let me know and I'll update the response accordingly.",
+      "ms": 4001
+    }
+  ]
+}
