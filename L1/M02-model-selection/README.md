@@ -18,6 +18,9 @@ for your own job, before you commit.
 In this module we measure the four things that decide the choice, using regular code as the baseline:
 [examples/01-choosing-a-model](examples/01-choosing-a-model/).
 
+> **Session notes:** [day 1](session-notes/day-1-models-tokens-and-cost.md) and
+> [day 2](session-notes/day-2-selection-exercise.md) are the notes shown in class, with a quiz for each topic.
+>
 > **Step-by-step guide:** [walkthroughs/01-choosing-a-model](walkthroughs/01-choosing-a-model/README.md) explains
 > each step in plain words, with the command to run and the output to expect.
 
