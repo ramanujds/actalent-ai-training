@@ -1,0 +1,322 @@
+{
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 3903,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 329,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 321,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 316,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 323,
+      "tokens_in": 52,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 452,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 317,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 314,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 100}",
+      "ms": 314,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 317,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 450,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 337,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 318,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 321,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 316,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 605,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 356,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 332,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 320,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 322,
+      "tokens_in": 59,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 602,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 313,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 313,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 318,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 318,
+      "tokens_in": 57,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 451,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 316,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 347,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 326,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 45}",
+      "ms": 320,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 605,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 318,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 343,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 317,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 316,
+      "tokens_in": 58,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 449,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 316,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 315,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 340,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 700 - 300}",
+      "ms": 452,
+      "tokens_in": 57,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 603,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 314,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 342,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 326,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 320,
+      "tokens_in": 58,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?\n": [
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 603,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 359,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 327,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 90\n}",
+      "ms": 455,
+      "tokens_in": 60,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 90\n}",
+      "ms": 457,
+      "tokens_in": 60,
+      "tokens_out": 10
+    }
+  ]
+}

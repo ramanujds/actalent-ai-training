@@ -24,6 +24,12 @@ L1/
     walkthroughs/
     lab/                         the model selection exercise (Fri 11 Dec) and the sheet to fill in
     use-cases.md
+  M03-prompt-engineering/        <- Session 3 and the Saturday lab: writing prompts that work every time
+    README.md
+    examples/
+    walkthroughs/
+    lab/                         the prompt lab (Sat 12 Dec): a starter project and the change log to fill in
+    use-cases.md
 ```
 
 Each module has its own `README.md`. Open it first: it lists every activity, example and lab in the order you meet
@@ -73,7 +79,7 @@ ollama pull llama3.1:8b
 
 **Check:** `ollama list` shows `llama3.1:8b`.
 
-Optional, for comparing models in M1 step 5 and M2 step 5 (about 6 GB more):
+Optional, for comparing models in M1 step 5, M2 step 5 and M3 step 5 (about 6 GB more):
 
 ```bash
 ollama pull llama3:8b

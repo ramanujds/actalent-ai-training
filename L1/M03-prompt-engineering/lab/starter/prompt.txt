@@ -1,0 +1,5 @@
+Reply with JSON only, like {"refund": 120}. No other text.
+
+Customer message: {message}
+Order total: Rs {order_total}
+How much should we refund?

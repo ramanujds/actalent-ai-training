@@ -1,0 +1,1602 @@
+{
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 392,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 301,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 299,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 300,
+      "tokens_in": 52,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 300,
+      "tokens_in": 52,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 429,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 328,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 304,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 301,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 299,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 300,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 301,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 300,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 311,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 301,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 303,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 300,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 304,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 299,
+      "tokens_in": 59,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 59,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 301,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 296,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 300,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 297,
+      "tokens_in": 57,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 428,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 322,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 299,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 302,
+      "tokens_in": 54,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 298,
+      "tokens_in": 54,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 300,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 318,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 296,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 299,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 300,
+      "tokens_in": 58,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 424,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 600}",
+      "ms": 308,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 520}",
+      "ms": 299,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 300,
+      "tokens_in": 57,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 297,
+      "tokens_in": 57,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 300,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 296,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 58,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 58,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Reply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 300,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 301,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 299,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 60,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 297,
+      "tokens_in": 60,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 425,
+      "tokens_in": 68,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 300,
+      "tokens_in": 68,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 324,
+      "tokens_in": 68,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 302,
+      "tokens_in": 68,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 190}",
+      "ms": 300,
+      "tokens_in": 68,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 421,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 342,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 314,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 180}",
+      "ms": 302,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 297,
+      "tokens_in": 70,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 422,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 299,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 70,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 564,
+      "tokens_in": 75,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 316,
+      "tokens_in": 75,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 75,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 75,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 296,
+      "tokens_in": 75,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 567,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 296,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 310,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 73,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 45}",
+      "ms": 422,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 315,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 298,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 45}",
+      "ms": 298,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 22.22}",
+      "ms": 386,
+      "tokens_in": 70,
+      "tokens_out": 9
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 566,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 319,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 297,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 297,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 440}",
+      "ms": 302,
+      "tokens_in": 74,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 600}",
+      "ms": 569,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 297,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 600}",
+      "ms": 296,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 500}",
+      "ms": 299,
+      "tokens_in": 73,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 301,
+      "tokens_in": 73,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 564,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 304,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 299,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 74,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 74,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a world-class expert. Think very carefully. This is VERY IMPORTANT!\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 566,
+      "tokens_in": 76,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 319,
+      "tokens_in": 76,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 307,
+      "tokens_in": 76,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 297,
+      "tokens_in": 76,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 297,
+      "tokens_in": 76,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 426,
+      "tokens_in": 64,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 312,
+      "tokens_in": 64,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 298,
+      "tokens_in": 64,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 298,
+      "tokens_in": 64,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 400 - 250}",
+      "ms": 424,
+      "tokens_in": 64,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 428,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0.5 * 600}",
+      "ms": 506,
+      "tokens_in": 66,
+      "tokens_out": 12
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 303,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 302,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 309,
+      "tokens_in": 66,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 421,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 308,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 299,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 298,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 66,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 567,
+      "tokens_in": 71,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 297,
+      "tokens_in": 71,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 71,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 300,
+      "tokens_in": 71,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 299,
+      "tokens_in": 71,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 306,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 297,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 297,
+      "tokens_in": 69,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 15}",
+      "ms": 425,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 329,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 45}",
+      "ms": 297,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 300,
+      "tokens_in": 66,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 25}",
+      "ms": 298,
+      "tokens_in": 66,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 565,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 312,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 301,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 20}",
+      "ms": 300,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 299,
+      "tokens_in": 70,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 700}",
+      "ms": 574,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 500}",
+      "ms": 330,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 600}",
+      "ms": 299,
+      "tokens_in": 69,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 500\n}",
+      "ms": 424,
+      "tokens_in": 69,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 600}",
+      "ms": 297,
+      "tokens_in": 69,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 302,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 300,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 300,
+      "tokens_in": 70,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 70,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 303,
+      "tokens_in": 72,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 72,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 72,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 299,
+      "tokens_in": 72,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 299,
+      "tokens_in": 72,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 429,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 296,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 296,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 297,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 297,
+      "tokens_in": 85,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 422,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 311,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 296,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 425,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 308,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 584,
+      "tokens_in": 92,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 307,
+      "tokens_in": 92,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 297,
+      "tokens_in": 92,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 92,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 92,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 565,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 297,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 316,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 298,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 300,
+      "tokens_in": 90,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 421,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 308,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 302,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 300,
+      "tokens_in": 87,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 564,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 296,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 312,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 296,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 300,
+      "tokens_in": 91,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 300\n}",
+      "ms": 690,
+      "tokens_in": 90,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 320,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 301,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 300,
+      "tokens_in": 90,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 303,
+      "tokens_in": 90,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 569,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 311,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 91,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 296,
+      "tokens_in": 91,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 566,
+      "tokens_in": 93,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 319,
+      "tokens_in": 93,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 298,
+      "tokens_in": 93,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 60\n}",
+      "ms": 423,
+      "tokens_in": 93,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 298,
+      "tokens_in": 93,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: My Rs 250 biryani never arrived.\nOrder total: Rs 400\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 430,
+      "tokens_in": 97,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 296,
+      "tokens_in": 97,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 297,
+      "tokens_in": 97,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 301,
+      "tokens_in": 97,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 298,
+      "tokens_in": 97,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The food came 30 minutes late and it was cold.\nOrder total: Rs 600\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 423,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: 2 lassis were missing, Rs 120 each.\nOrder total: Rs 500\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 422,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 296,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 302,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 298,
+      "tokens_in": 99,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Everything in my Rs 900 order was wrong. I got someone else's food.\nOrder total: Rs 900\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 568,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 312,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 297,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 297,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 104,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: One naan was missing from my order. It costs Rs 40.\nOrder total: Rs 350\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 575,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 296,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 299,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 303,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 40}",
+      "ms": 302,
+      "tokens_in": 102,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The delivery was an hour late but the food was fine.\nOrder total: Rs 450\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 423,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 305,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 300,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 296,
+      "tokens_in": 99,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 99,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I got the wrong drink. I ordered a Rs 80 mango lassi.\nOrder total: Rs 520\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 565,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 328,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 397,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 300,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 305,
+      "tokens_in": 103,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: The Rs 300 paneer wrap was missing and the fries were cold.\nOrder total: Rs 700\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 566,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 312,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 299,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 304,
+      "tokens_in": 102,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 300}",
+      "ms": 305,
+      "tokens_in": 102,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: I paid Rs 220 for a thali and the rider never showed up.\nOrder total: Rs 220\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 569,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 311,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 301,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 103,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 103,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | system none | You are a careful support agent for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nCustomer message: Two of my three samosas (Rs 30 each) were not in the bag.\nOrder total: Rs 150\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 569,
+      "tokens_in": 105,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 105,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 299,
+      "tokens_in": 105,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 301,
+      "tokens_in": 105,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 105,
+      "tokens_out": 7
+    }
+  ]
+}
