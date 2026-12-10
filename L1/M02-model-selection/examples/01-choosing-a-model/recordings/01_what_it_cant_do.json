@@ -1,0 +1,54 @@
+{
+  "llama3.1:8b | temperature default | context default | Here is a food order:\nChicken biryani: 2 x Rs 249\nPaneer tikka: 1 x Rs 219\nButter naan: 6 x Rs 45\nDal makhani: 1 x Rs 189\nGulab jamun: 4 x Rs 35\nMasala chaas: 3 x Rs 49\nVeg pulao: 1 x Rs 179\nRaita: 2 x Rs 39\nWhat is the total in rupees? Reply with the number only.": [
+    {
+      "answer": "2599",
+      "ms": 2581,
+      "tokens_in": 126,
+      "tokens_out": 3
+    },
+    {
+      "answer": "1149",
+      "ms": 170,
+      "tokens_in": 126,
+      "tokens_out": 3
+    },
+    {
+      "answer": "16236",
+      "ms": 162,
+      "tokens_in": 126,
+      "tokens_out": 3
+    },
+    {
+      "answer": "249 x 2 = 498\n498 + 219 = 717\n717 + 45 x 6 = 717 + 270 = 987\n987 + 189 = 1176\n1176 + 35 x 4 = 1176 + 140 = 1316\n1316 + 49 x 3 = 1316 + 147 = 1463\n1463 + 179 = 1642\n1642 + 39 x 2 = 1642 + 78 = 1720\n1720",
+      "ms": 6335,
+      "tokens_in": 126,
+      "tokens_out": 115
+    },
+    {
+      "answer": "15941",
+      "ms": 168,
+      "tokens_in": 126,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | A customer of our food delivery app asks: 'My food arrived 40 minutes late. Can I get my money back?' What does our refund policy say? Answer in one sentence.": [
+    {
+      "answer": "According to our refund policy, customers are entitled to a full or partial refund if their order is delayed by more than 30 minutes, but only if the delay was caused by our service or our partner restaurant's fault, and not due to circumstances beyond our control.",
+      "ms": 3205,
+      "tokens_in": 47,
+      "tokens_out": 54
+    },
+    {
+      "answer": "According to our standard refund policy, customers are eligible for a full or partial refund if their food is delayed by more than 30 minutes, and in this case, the 40-minute delay meets this criteria.",
+      "ms": 2381,
+      "tokens_in": 47,
+      "tokens_out": 43
+    },
+    {
+      "answer": "According to our refund policy, we guarantee delivery within 30 minutes, and if the delivery time exceeds this window, the customer is entitled to a full refund or a store credit.",
+      "ms": 2000,
+      "tokens_in": 47,
+      "tokens_out": 37
+    }
+  ]
+}

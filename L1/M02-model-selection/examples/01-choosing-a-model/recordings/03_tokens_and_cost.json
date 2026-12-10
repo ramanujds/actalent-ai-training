@@ -1,0 +1,102 @@
+{
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive",
+      "ms": 185,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 109,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive.",
+      "ms": 180,
+      "tokens_in": 38,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Explain why in two or three sentences.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "This review is positive. The reviewer uses the phrase \"Not bad at all\", which is a neutral to positive sentiment, and also states that they would order again, indicating a willingness to repeat the experience.",
+      "ms": 2327,
+      "tokens_in": 37,
+      "tokens_out": 42
+    },
+    {
+      "answer": "This review is positive. The reviewer uses the phrase \"Not bad at all\", which implies a neutral or positive tone, and also states that they would order again, indicating satisfaction with their experience.",
+      "ms": 2217,
+      "tokens_in": 37,
+      "tokens_out": 40
+    },
+    {
+      "answer": "This review is positive. The reviewer uses the phrase \"Not bad at all\", which indicates a neutral or slightly positive opinion, but then also states that they would order again, implying a level of satisfaction or approval.",
+      "ms": 2365,
+      "tokens_in": 37,
+      "tokens_out": 44
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | You label customer reviews for a food delivery app. Read each review carefully. Sarcasm counts as negative. Mixed reviews count as positive if the customer would order again. Reply with one word: positive or negative.\n\nHere are some examples:\nReview: The pizza was great and arrived hot.\nAnswer: positive\nReview: Worst biryani I have ever had.\nAnswer: negative\nReview: Fresh, tasty and on time. Loved it.\nAnswer: positive\nReview: The rider was rude and the bag was torn.\nAnswer: negative\nReview: Perfect packing, still warm when it came.\nAnswer: positive\nReview: Cold fries and a soggy burger.\nAnswer: negative\nReview: Quick delivery and generous portions.\nAnswer: positive\nReview: Half the order was missing.\nAnswer: negative\n\nReview: Not bad at all, I would order again.\nAnswer:": [
+    {
+      "answer": "positive",
+      "ms": 121,
+      "tokens_in": 186,
+      "tokens_out": 2
+    },
+    {
+      "answer": "positive",
+      "ms": 109,
+      "tokens_in": 186,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 108,
+      "tokens_in": 186,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Here is a food order:\nChicken biryani: 2 x Rs 249\nPaneer tikka: 1 x Rs 219\nButter naan: 6 x Rs 45\nDal makhani: 1 x Rs 189\nGulab jamun: 4 x Rs 35\nMasala chaas: 3 x Rs 49\nVeg pulao: 1 x Rs 179\nRaita: 2 x Rs 39\nWhat is the total in rupees? Reply with the number only.": [
+    {
+      "answer": "249*2=498\n219\n45*6=270\n189\n35*4=140\n49*3=147\n179\n39*2=78\nTotal: 498+219+270+189+140+147+179+78=1980",
+      "ms": 3186,
+      "tokens_in": 126,
+      "tokens_out": 58
+    },
+    {
+      "answer": "1084",
+      "ms": 168,
+      "tokens_in": 126,
+      "tokens_out": 3
+    },
+    {
+      "answer": "249*2=498\n219+498=717\n45*6=270\n270+717=987\n189+987=1176\n1176+1176=2352\n35*4=140\n140+2352=2492\n49*3=147\n2492+147=2639\n2639+179=2818\n39*2=78\n2818+78=2896\n2896",
+      "ms": 5103,
+      "tokens_in": 126,
+      "tokens_out": 93
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Here is a food order:\nChicken biryani: 2 x Rs 249\nPaneer tikka: 1 x Rs 219\nButter naan: 6 x Rs 45\nDal makhani: 1 x Rs 189\nGulab jamun: 4 x Rs 35\nMasala chaas: 3 x Rs 49\nVeg pulao: 1 x Rs 179\nRaita: 2 x Rs 39\nWhat is the total in rupees? Show your working step by step.": [
+    {
+      "answer": "To calculate the total cost of the order, I'll break it down step by step:\n\n1. Chicken biryani:\n   2 x Rs 249 = Rs 498\n\n2. Paneer tikka:\n   1 x Rs 219 = Rs 219\n\n3. Butter naan:\n   6 x Rs 45 = Rs 270\n\n4. Dal makhani:\n   1 x Rs 189 = Rs 189\n\n5. Gulab jamun:\n   4 x Rs 35 = Rs 140\n\n6. Masala chaas:\n   3 x Rs 49 = Rs 147\n\n7. Veg pulao:\n   1 x Rs 179 = Rs 179\n\n8. Raita:\n   2 x Rs 39 = Rs 78\n\nNow, let's add up the costs:\n\nRs 498 + Rs 219 = Rs 717\nRs 717 + Rs 270 = Rs 987\nRs 987 + Rs 189 = Rs 1176\nRs 1176 + Rs 140 = Rs 1316\nRs 1316 + Rs 147 = Rs 1463\nRs 1463 + Rs 179 = Rs 1642\nRs 1642 + Rs 78 = Rs 1720\n\nThe total cost of the order is: **Rs 1720**",
+      "ms": 15787,
+      "tokens_in": 127,
+      "tokens_out": 284
+    },
+    {
+      "answer": "Here's the step-by-step calculation:\n\n**Chicken Biryani:** 2 x Rs 249 = 2 x 249 = Rs 498\n**Paneer Tikka:** 1 x Rs 219 = Rs 219\n**Butter Naan:** 6 x Rs 45 = 6 x 45 = Rs 270\n**Dal Makhani:** 1 x Rs 189 = Rs 189\n**Gulab Jamun:** 4 x Rs 35 = 4 x 35 = Rs 140\n**Masala Chaas:** 3 x Rs 49 = 3 x 49 = Rs 147\n**Veg Pulao:** 1 x Rs 179 = Rs 179\n**Raita:** 2 x Rs 39 = 2 x 39 = Rs 78\n\nNow, let's add all the individual totals:\nRs 498 + Rs 219 = Rs 717\nRs 717 + Rs 270 = Rs 987\nRs 987 + Rs 189 = Rs 1176\nRs 1176 + Rs 140 = Rs 1316\nRs 1316 + Rs 147 = Rs 1463\nRs 1463 + Rs 179 = Rs 1642\nRs 1642 + Rs 78 = Rs 1720\n\n**The total comes out to be:** Rs 1720",
+      "ms": 14681,
+      "tokens_in": 127,
+      "tokens_out": 290
+    },
+    {
+      "answer": "Here's the step-by-step calculation:\n\n**Step 1: Calculate the cost of Chicken Biryani**\n2 x Rs 249 = Rs 498\n\n**Step 2: Calculate the cost of Paneer Tikka**\n1 x Rs 219 = Rs 219\n\n**Step 3: Calculate the cost of Butter Naan**\n6 x Rs 45 = Rs 270\n\n**Step 4: Calculate the cost of Dal Makhani**\n1 x Rs 189 = Rs 189\n\n**Step 5: Calculate the cost of Gulab Jamun**\n4 x Rs 35 = Rs 140\n\n**Step 6: Calculate the cost of Masala Chaas**\n3 x Rs 49 = Rs 147\n\n**Step 7: Calculate the cost of Veg Pulao**\n1 x Rs 179 = Rs 179\n\n**Step 8: Calculate the cost of Raita**\n2 x Rs 39 = Rs 78\n\n**Step 9: Add up the costs of all the items**\nRs 498 + Rs 219 = Rs 717\nRs 717 + Rs 270 = Rs 987\nRs 987 + Rs 189 = Rs 1176\nRs 1176 + Rs 140 = Rs 1316\nRs 1316 + Rs 147 = Rs 1463\nRs 1463 + Rs 179 = Rs 1642\nRs 1642 + Rs 78 = Rs 1720\n\n**Total: Rs 1720**\n\nTherefore, the total cost of the food order is Rs 1720.",
+      "ms": 14115,
+      "tokens_in": 127,
+      "tokens_out": 328
+    }
+  ]
+}

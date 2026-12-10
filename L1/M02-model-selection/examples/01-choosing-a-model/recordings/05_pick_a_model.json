@@ -1,0 +1,626 @@
+{
+  "llama3.2:1b | temperature default | context default | Reply with the word OK.": [
+    {
+      "answer": "OK",
+      "ms": 2858,
+      "tokens_in": 31,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "positive",
+      "ms": 46,
+      "tokens_in": 51,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive.",
+      "ms": 35,
+      "tokens_in": 51,
+      "tokens_out": 3
+    },
+    {
+      "answer": "positive",
+      "ms": 25,
+      "tokens_in": 51,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Worst biryani I have ever had.": [
+    {
+      "answer": "Negative.",
+      "ms": 56,
+      "tokens_in": 52,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 48,
+      "tokens_in": 52,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 37,
+      "tokens_in": 52,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive.",
+      "ms": 89,
+      "tokens_in": 53,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 109,
+      "tokens_in": 53,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 44,
+      "tokens_in": 53,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Great, another cold dinner. Just what I wanted.": [
+    {
+      "answer": "Negative.",
+      "ms": 70,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 34,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 36,
+      "tokens_in": 54,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Five stars for the packaging, zero for the taste.": [
+    {
+      "answer": "Negative.",
+      "ms": 53,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 42,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 35,
+      "tokens_in": 54,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I can't say I didn't enjoy it.": [
+    {
+      "answer": "Negative.",
+      "ms": 65,
+      "tokens_in": 53,
+      "tokens_out": 3
+    },
+    {
+      "answer": "positive",
+      "ms": 32,
+      "tokens_in": 53,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive.",
+      "ms": 34,
+      "tokens_in": 53,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not cold, not late, not wrong. Finally!": [
+    {
+      "answer": "Positive.",
+      "ms": 56,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 33,
+      "tokens_in": 54,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 32,
+      "tokens_in": 54,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I was worried it would be soggy, but it was perfect.": [
+    {
+      "answer": "Positive.",
+      "ms": 52,
+      "tokens_in": 57,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 32,
+      "tokens_in": 57,
+      "tokens_out": 3
+    },
+    {
+      "answer": "positive",
+      "ms": 23,
+      "tokens_in": 57,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Wow. Just wow. 45 minutes for a cold samosa.": [
+    {
+      "answer": "Negative.",
+      "ms": 53,
+      "tokens_in": 57,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 43,
+      "tokens_in": 57,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 35,
+      "tokens_in": 57,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.2:1b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The fries were missing and the burger was cold.": [
+    {
+      "answer": "Negative.",
+      "ms": 54,
+      "tokens_in": 53,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 35,
+      "tokens_in": 53,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 32,
+      "tokens_in": 53,
+      "tokens_out": 3
+    }
+  ],
+  "llama3:8b | temperature default | context default | Reply with the word OK.": [
+    {
+      "answer": "OK",
+      "ms": 2993,
+      "tokens_in": 16,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive",
+      "ms": 201,
+      "tokens_in": 36,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 63,
+      "tokens_in": 36,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 62,
+      "tokens_in": 36,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Worst biryani I have ever had.": [
+    {
+      "answer": "Negative",
+      "ms": 185,
+      "tokens_in": 37,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative",
+      "ms": 63,
+      "tokens_in": 37,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative",
+      "ms": 63,
+      "tokens_in": 37,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive",
+      "ms": 182,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 65,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 63,
+      "tokens_in": 38,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Great, another cold dinner. Just what I wanted.": [
+    {
+      "answer": "Negative",
+      "ms": 184,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative",
+      "ms": 63,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative.",
+      "ms": 92,
+      "tokens_in": 39,
+      "tokens_out": 3
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Five stars for the packaging, zero for the taste.": [
+    {
+      "answer": "Negative",
+      "ms": 185,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative",
+      "ms": 68,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative",
+      "ms": 79,
+      "tokens_in": 39,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I can't say I didn't enjoy it.": [
+    {
+      "answer": "Neutral",
+      "ms": 182,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative.",
+      "ms": 97,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative",
+      "ms": 82,
+      "tokens_in": 38,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not cold, not late, not wrong. Finally!": [
+    {
+      "answer": "Positive",
+      "ms": 183,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 62,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 66,
+      "tokens_in": 39,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I was worried it would be soggy, but it was perfect.": [
+    {
+      "answer": "Positive",
+      "ms": 189,
+      "tokens_in": 42,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 70,
+      "tokens_in": 42,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 65,
+      "tokens_in": 42,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Wow. Just wow. 45 minutes for a cold samosa.": [
+    {
+      "answer": "Positive",
+      "ms": 186,
+      "tokens_in": 42,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 64,
+      "tokens_in": 42,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive",
+      "ms": 62,
+      "tokens_in": 42,
+      "tokens_out": 2
+    }
+  ],
+  "llama3:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The fries were missing and the burger was cold.": [
+    {
+      "answer": "Negative",
+      "ms": 184,
+      "tokens_in": 38,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative.",
+      "ms": 107,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative",
+      "ms": 64,
+      "tokens_in": 38,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Reply with the word OK.": [
+    {
+      "answer": "OK",
+      "ms": 3679,
+      "tokens_in": 16,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The pizza was great and arrived hot.": [
+    {
+      "answer": "Positive.",
+      "ms": 256,
+      "tokens_in": 36,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 134,
+      "tokens_in": 36,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 130,
+      "tokens_in": 36,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Worst biryani I have ever had.": [
+    {
+      "answer": "Negative.",
+      "ms": 273,
+      "tokens_in": 37,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative",
+      "ms": 88,
+      "tokens_in": 37,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative.",
+      "ms": 129,
+      "tokens_in": 37,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not bad at all, I would order again.": [
+    {
+      "answer": "Positive.",
+      "ms": 257,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 130,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 128,
+      "tokens_in": 38,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Great, another cold dinner. Just what I wanted.": [
+    {
+      "answer": "Negative.",
+      "ms": 257,
+      "tokens_in": 39,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 129,
+      "tokens_in": 39,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 131,
+      "tokens_in": 39,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Five stars for the packaging, zero for the taste.": [
+    {
+      "answer": "Negative.",
+      "ms": 273,
+      "tokens_in": 39,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 130,
+      "tokens_in": 39,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 132,
+      "tokens_in": 39,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I can't say I didn't enjoy it.": [
+    {
+      "answer": "Neutral.",
+      "ms": 266,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 131,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Neutral",
+      "ms": 103,
+      "tokens_in": 38,
+      "tokens_out": 2
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Not cold, not late, not wrong. Finally!": [
+    {
+      "answer": "Positive.",
+      "ms": 266,
+      "tokens_in": 39,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive",
+      "ms": 88,
+      "tokens_in": 39,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Positive.",
+      "ms": 131,
+      "tokens_in": 39,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: I was worried it would be soggy, but it was perfect.": [
+    {
+      "answer": "Positive.",
+      "ms": 270,
+      "tokens_in": 42,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 134,
+      "tokens_in": 42,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Positive.",
+      "ms": 149,
+      "tokens_in": 42,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: Wow. Just wow. 45 minutes for a cold samosa.": [
+    {
+      "answer": "Negative",
+      "ms": 222,
+      "tokens_in": 42,
+      "tokens_out": 2
+    },
+    {
+      "answer": "Negative.",
+      "ms": 132,
+      "tokens_in": 42,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 146,
+      "tokens_in": 42,
+      "tokens_out": 3
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Is this review positive or negative? Reply with one word: positive or negative.\nReview: The fries were missing and the burger was cold.": [
+    {
+      "answer": "Negative.",
+      "ms": 267,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 131,
+      "tokens_in": 38,
+      "tokens_out": 3
+    },
+    {
+      "answer": "Negative.",
+      "ms": 132,
+      "tokens_in": 38,
+      "tokens_out": 3
+    }
+  ]
+}

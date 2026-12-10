@@ -1,0 +1,12 @@
+[project]
+name = "m2-choosing-a-model"
+version = "0.1.0"
+description = "M2: what models can't do, tokens, cost, context windows, and picking a model on evidence"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40", # only used when LLM_PROVIDER=openai
+]
+
+[tool.uv]
+package = false

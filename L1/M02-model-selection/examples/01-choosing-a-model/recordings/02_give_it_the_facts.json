@@ -1,0 +1,42 @@
+{
+  "llama3.1:8b | temperature default | context default | A customer of our food delivery app asks: 'My food arrived 40 minutes late. Can I get my money back?' What does our refund policy say? Answer in one sentence.": [
+    {
+      "answer": "According to our refund policy, customers are eligible for a full refund or store credit if their order is delayed by more than 30 minutes from the estimated delivery time.",
+      "ms": 1926,
+      "tokens_in": 47,
+      "tokens_out": 34
+    },
+    {
+      "answer": "According to our refund policy, a 15-minute window is allowed for delays due to circumstances beyond our control, and we offer a partial refund or voucher for a future order, but not a full refund, for orders that arrive more than 15 minutes late.",
+      "ms": 2877,
+      "tokens_in": 47,
+      "tokens_out": 53
+    },
+    {
+      "answer": "Our refund policy states that we will provide a full or partial refund for late deliveries only if they are delayed by more than 30 minutes, and we will review each case individually to determine the appropriate compensation.",
+      "ms": 2309,
+      "tokens_in": 47,
+      "tokens_out": 42
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | Our refund policy:\n- Missing or wrong items: we refund the price of those items.\n- Late or cold food: no money back. The customer gets a Rs 50 apology coupon.\n- Refunds go back to the original payment method within 5 working days.\n\nA customer of our food delivery app asks: 'My food arrived 40 minutes late. Can I get my money back?' What does our refund policy say? Answer in one sentence.": [
+    {
+      "answer": "According to our refund policy, since the food arrived late but not missing or wrong, you will receive a Rs 50 apology coupon, but no full or partial refund.",
+      "ms": 2452,
+      "tokens_in": 101,
+      "tokens_out": 35
+    },
+    {
+      "answer": "According to our refund policy, since the food arrived late, but not missing or wrong, the customer gets a Rs 50 apology coupon, but no money back.",
+      "ms": 1828,
+      "tokens_in": 101,
+      "tokens_out": 34
+    },
+    {
+      "answer": "Unfortunately, our refund policy states that late food does not qualify for a refund, but the customer is entitled to a Rs 50 apology coupon.",
+      "ms": 1671,
+      "tokens_in": 101,
+      "tokens_out": 30
+    }
+  ]
+}

@@ -18,6 +18,12 @@ L1/
     examples/                    small programs the instructor runs in class; you can run them too
     walkthroughs/                step-by-step guides to the examples: what to run and what to expect
     use-cases.md                 the apps we talk about
+  M02-model-selection/           <- Sessions 2 and 3: choosing a model
+    README.md
+    examples/
+    walkthroughs/
+    lab/                         the model selection exercise (Fri 11 Dec) and the sheet to fill in
+    use-cases.md
 ```
 
 Each module has its own `README.md`. Open it first: it lists every activity, example and lab in the order you meet
@@ -66,6 +72,13 @@ ollama pull llama3.1:8b
 ```
 
 **Check:** `ollama list` shows `llama3.1:8b`.
+
+Optional, for comparing models in M1 step 5 and M2 step 5 (about 6 GB more):
+
+```bash
+ollama pull llama3:8b
+ollama pull llama3.2:1b
+```
 
 For OpenAI, set your key in the terminal you run the examples from. Never put a key in code or commit it.
 
