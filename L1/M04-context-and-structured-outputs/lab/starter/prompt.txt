@@ -1,0 +1,11 @@
+Rules:
+- Refund the price of items that are missing or wrong.
+- Late or cold food gets no refund.
+- Never refund more than the order total.
+
+Reply with JSON only, like {"refund": 120}. No other text.
+
+{context}
+
+Customer message: {message}
+How much should we refund?

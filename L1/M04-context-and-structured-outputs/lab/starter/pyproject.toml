@@ -1,0 +1,12 @@
+[project]
+name = "m4-context-lab"
+version = "0.1.0"
+description = "M4 context lab: make the refund helper produce answers the refund service accepts without repair"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40", # only used when LLM_PROVIDER=openai
+]
+
+[tool.uv]
+package = false

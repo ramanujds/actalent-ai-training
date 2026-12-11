@@ -191,5 +191,5 @@ You get an unreliable refund prompt that scores about 50%. You improve it until 
 hand in the before and after. The brief is in [lab/README.md](lab/README.md). The [use cases](use-cases.md) describe
 the jobs.
 
-Next: M4 Context engineering and structured outputs: what to put in front of the model, and how to make sure the
-answer is data your code can trust.
+Next: [M4 Context engineering and structured outputs](../M04-context-and-structured-outputs/README.md): what to put in
+front of the model, and how to make sure the answer is data your code can trust.

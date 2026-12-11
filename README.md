@@ -30,6 +30,12 @@ L1/
     walkthroughs/
     lab/                         the prompt lab (Sat 12 Dec): a starter project and the change log to fill in
     use-cases.md
+  M04-context-and-structured-outputs/   <- Session 4 (Sat 12 Dec): the right facts in, the right shape out
+    README.md
+    examples/
+    walkthroughs/
+    lab/                         the context lab (Sat 12 Dec, after lunch): a starter project and the change log
+    use-cases.md
 ```
 
 Each module has its own `README.md`. Open it first: it lists every activity, example and lab in the order you meet
@@ -77,7 +83,7 @@ For Ollama, install it from the link above, then download the model once:
 ollama pull llama3.1:8b
 ```
 
-**Check:** `ollama list` shows `llama3.1:8b`.
+**Check:** `ollama list` shows `llama3.1:8b`, and `ollama --version` is 0.5 or later (M4 uses its schema mode).
 
 Optional, for comparing models in M1 step 5, M2 step 5 and M3 step 5 (about 6 GB more):
 

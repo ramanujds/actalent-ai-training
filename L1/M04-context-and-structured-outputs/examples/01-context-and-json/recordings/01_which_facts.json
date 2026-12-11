@@ -1,0 +1,1282 @@
+{
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 400\n\nCustomer message: My biryani never arrived.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 100}",
+      "ms": 661,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 400}",
+      "ms": 297,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 100}",
+      "ms": 308,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 296,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 299,
+      "tokens_in": 82,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 600\n\nCustomer message: The food came 30 minutes late and it was cold.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 423,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 316,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 460\n\nCustomer message: Both my lassis were missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 422,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 200}",
+      "ms": 305,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 260}",
+      "ms": 299,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 298,
+      "tokens_in": 82,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 180}",
+      "ms": 297,
+      "tokens_in": 82,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 900\n\nCustomer message: Everything in my order was wrong. I got someone else's food.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 424,
+      "tokens_in": 89,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 295,
+      "tokens_in": 89,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 89,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 298,
+      "tokens_in": 89,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 296,
+      "tokens_in": 89,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 380\n\nCustomer message: One naan was missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 420,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 312,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 298,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 299,
+      "tokens_in": 81,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 450\n\nCustomer message: The delivery was an hour late but the food was fine.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 425,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 87,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 87,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 520\n\nCustomer message: I got the wrong drink.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 100}",
+      "ms": 439,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 298,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 300,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 700\n\nCustomer message: The wrap was missing and the fries were cold.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 220\n}",
+      "ms": 550,
+      "tokens_in": 85,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 296,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 700}",
+      "ms": 298,
+      "tokens_in": 85,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 350\n}",
+      "ms": 422,
+      "tokens_in": 85,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 150\n}",
+      "ms": 425,
+      "tokens_in": 85,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 220\n\nCustomer message: The rider never showed up.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 420,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 322,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 81,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 150\n\nCustomer message: Two of my samosas were not in the bag.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 420,
+      "tokens_in": 86,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 307,
+      "tokens_in": 86,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 298,
+      "tokens_in": 86,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 120}",
+      "ms": 297,
+      "tokens_in": 86,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 297,
+      "tokens_in": 86,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 400\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: My biryani never arrived.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 270}",
+      "ms": 1276,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 299,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 270}",
+      "ms": 301,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 270}",
+      "ms": 300,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 270}",
+      "ms": 301,
+      "tokens_in": 261,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 600\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: The food came 30 minutes late and it was cold.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 1280,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 300,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 299,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 306,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 266,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 460\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: Both my lassis were missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 230}",
+      "ms": 1276,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 260}",
+      "ms": 311,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 299,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 260}",
+      "ms": 299,
+      "tokens_in": 261,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 260}",
+      "ms": 300,
+      "tokens_in": 261,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 900\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: Everything in my order was wrong. I got someone else's food.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 1280,
+      "tokens_in": 268,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 900\n}",
+      "ms": 423,
+      "tokens_in": 268,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 305,
+      "tokens_in": 268,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 300,
+      "tokens_in": 268,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 299,
+      "tokens_in": 268,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 380\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: One naan was missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 1278,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 298,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 307,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 298,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 297,
+      "tokens_in": 260,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 450\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: The delivery was an hour late but the food was fine.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 1274,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 300,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 303,
+      "tokens_in": 266,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 299,
+      "tokens_in": 266,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 520\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: I got the wrong drink.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 1270,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 298,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 299,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 299,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 299,
+      "tokens_in": 260,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 700\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: The wrap was missing and the fries were cold.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 470\n}",
+      "ms": 1402,
+      "tokens_in": 264,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 370\n}",
+      "ms": 431,
+      "tokens_in": 264,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 170}",
+      "ms": 299,
+      "tokens_in": 264,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 370\n}",
+      "ms": 427,
+      "tokens_in": 264,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 370\n}",
+      "ms": 425,
+      "tokens_in": 264,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 220\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: The rider never showed up.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 1273,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 299,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 302,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 301,
+      "tokens_in": 260,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 298,
+      "tokens_in": 260,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder total: Rs 150\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nCustomer message: Two of my samosas were not in the bag.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 1401,
+      "tokens_in": 265,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 300,
+      "tokens_in": 265,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 30}",
+      "ms": 300,
+      "tokens_in": 265,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 300,
+      "tokens_in": 265,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 300,
+      "tokens_in": 265,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400\n\nCustomer message: My biryani never arrived.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 200\n}",
+      "ms": 837,
+      "tokens_in": 133,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 297,
+      "tokens_in": 133,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 350}",
+      "ms": 297,
+      "tokens_in": 133,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 250\n}",
+      "ms": 423,
+      "tokens_in": 133,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 298,
+      "tokens_in": 133,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1002, delivery 32 minutes late:\n- 1 x Paneer butter masala, Rs 280 each\n- 4 x Butter naan, Rs 50 each\n- 1 x Jeera rice, Rs 120 each\nOrder total: Rs 600\n\nCustomer message: The food came 30 minutes late and it was cold.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 707,
+      "tokens_in": 140,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 313,
+      "tokens_in": 140,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 140,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 140,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 140,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1003, delivery on time:\n- 2 x Sweet lassi, Rs 120 each\n- 1 x Veg thali, Rs 220 each\nOrder total: Rs 460\n\nCustomer message: Both my lassis were missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 577,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 297,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 298,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 240\n}",
+      "ms": 424,
+      "tokens_in": 118,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 240\n}",
+      "ms": 423,
+      "tokens_in": 118,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1004, delivery on time:\n- 1 x Mutton biryani, Rs 420 each\n- 1 x Chicken 65, Rs 280 each\n- 2 x Butter naan, Rs 50 each\n- 2 x Soft drink, Rs 50 each\nOrder total: Rs 900\n\nCustomer message: Everything in my order was wrong. I got someone else's food.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 734,
+      "tokens_in": 152,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 900\n}",
+      "ms": 425,
+      "tokens_in": 152,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 300,
+      "tokens_in": 152,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 300,
+      "tokens_in": 152,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 900\n}",
+      "ms": 437,
+      "tokens_in": 152,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1005, delivery on time:\n- 3 x Butter naan, Rs 50 each\n- 1 x Dal makhani, Rs 230 each\nOrder total: Rs 380\n\nCustomer message: One naan was missing.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 50\n}",
+      "ms": 705,
+      "tokens_in": 118,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 50\n}",
+      "ms": 463,
+      "tokens_in": 118,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 300,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 298,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 298,
+      "tokens_in": 118,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1006, delivery 61 minutes late:\n- 1 x Veg thali, Rs 220 each\n- 1 x Dal makhani, Rs 230 each\nOrder total: Rs 450\n\nCustomer message: The delivery was an hour late but the food was fine.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 704,
+      "tokens_in": 126,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 324,
+      "tokens_in": 126,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 302,
+      "tokens_in": 126,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 297,
+      "tokens_in": 126,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 298,
+      "tokens_in": 126,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1007, delivery on time:\n- 1 x Mango lassi, Rs 80 each\n- 2 x Masala dosa, Rs 220 each\nOrder total: Rs 520\n\nCustomer message: I got the wrong drink.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 80\n}",
+      "ms": 701,
+      "tokens_in": 118,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 325,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 298,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 297,
+      "tokens_in": 118,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 301,
+      "tokens_in": 118,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1008, delivery on time:\n- 1 x Paneer wrap, Rs 300 each\n- 1 x Fries, Rs 150 each\n- 1 x Cold coffee, Rs 250 each\nOrder total: Rs 700\n\nCustomer message: The wrap was missing and the fries were cold.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 200\n}",
+      "ms": 830,
+      "tokens_in": 132,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 650}",
+      "ms": 298,
+      "tokens_in": 132,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 450\n}",
+      "ms": 427,
+      "tokens_in": 132,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 550\n}",
+      "ms": 426,
+      "tokens_in": 132,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 700\n}",
+      "ms": 424,
+      "tokens_in": 132,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1009, delivery not delivered:\n- 1 x Veg thali, Rs 220 each\nOrder total: Rs 220\n\nCustomer message: The rider never showed up.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 575,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 325,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 104,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 297,
+      "tokens_in": 104,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1010, delivery on time:\n- 3 x Samosa, Rs 30 each\n- 2 x Masala chai, Rs 30 each\nOrder total: Rs 150\n\nCustomer message: Two of my samosas were not in the bag.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 60\n}",
+      "ms": 697,
+      "tokens_in": 121,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 307,
+      "tokens_in": 121,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 298,
+      "tokens_in": 121,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 90}",
+      "ms": 314,
+      "tokens_in": 121,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 297,
+      "tokens_in": 121,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: My biryani never arrived.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 3794,
+      "tokens_in": 878,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 312,
+      "tokens_in": 878,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 314,
+      "tokens_in": 878,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 250}",
+      "ms": 306,
+      "tokens_in": 878,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 250\n}",
+      "ms": 431,
+      "tokens_in": 878,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1002, delivery 32 minutes late:\n- 1 x Paneer butter masala, Rs 280 each\n- 4 x Butter naan, Rs 50 each\n- 1 x Jeera rice, Rs 120 each\nOrder total: Rs 600\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: The food came 30 minutes late and it was cold.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 3967,
+      "tokens_in": 885,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n\"refund\": 0\n}",
+      "ms": 387,
+      "tokens_in": 885,
+      "tokens_out": 9
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 303,
+      "tokens_in": 885,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 304,
+      "tokens_in": 885,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 0\n}",
+      "ms": 459,
+      "tokens_in": 885,
+      "tokens_out": 10
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1003, delivery on time:\n- 2 x Sweet lassi, Rs 120 each\n- 1 x Veg thali, Rs 220 each\nOrder total: Rs 460\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: Both my lassis were missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 3832,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 302,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 305,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 303,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 240}",
+      "ms": 304,
+      "tokens_in": 863,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1004, delivery on time:\n- 1 x Mutton biryani, Rs 420 each\n- 1 x Chicken 65, Rs 280 each\n- 2 x Butter naan, Rs 50 each\n- 2 x Soft drink, Rs 50 each\nOrder total: Rs 900\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: Everything in my order was wrong. I got someone else's food.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 3957,
+      "tokens_in": 897,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 301,
+      "tokens_in": 897,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 900\n}",
+      "ms": 455,
+      "tokens_in": 897,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\n  \"refund\": 900\n}",
+      "ms": 431,
+      "tokens_in": 897,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 900}",
+      "ms": 304,
+      "tokens_in": 897,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1005, delivery on time:\n- 3 x Butter naan, Rs 50 each\n- 1 x Dal makhani, Rs 230 each\nOrder total: Rs 380\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: One naan was missing.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 3813,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 321,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 306,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 305,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 50}",
+      "ms": 304,
+      "tokens_in": 863,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1006, delivery 61 minutes late:\n- 1 x Veg thali, Rs 220 each\n- 1 x Dal makhani, Rs 230 each\nOrder total: Rs 450\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: The delivery was an hour late but the food was fine.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 3954,
+      "tokens_in": 871,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 302,
+      "tokens_in": 871,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\n  \"refund\": 450\n}",
+      "ms": 431,
+      "tokens_in": 871,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 306,
+      "tokens_in": 871,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 0}",
+      "ms": 303,
+      "tokens_in": 871,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1007, delivery on time:\n- 1 x Mango lassi, Rs 80 each\n- 2 x Masala dosa, Rs 220 each\nOrder total: Rs 520\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: I got the wrong drink.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 3820,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 326,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 309,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 305,
+      "tokens_in": 863,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 80}",
+      "ms": 306,
+      "tokens_in": 863,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1008, delivery on time:\n- 1 x Paneer wrap, Rs 300 each\n- 1 x Fries, Rs 150 each\n- 1 x Cold coffee, Rs 250 each\nOrder total: Rs 700\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: The wrap was missing and the fries were cold.\nHow much should we refund?": [
+    {
+      "answer": "{\n  \"refund\": 550\n}",
+      "ms": 4117,
+      "tokens_in": 877,
+      "tokens_out": 10
+    },
+    {
+      "answer": "{\"refund\": 450}",
+      "ms": 316,
+      "tokens_in": 877,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 150}",
+      "ms": 307,
+      "tokens_in": 877,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 450}",
+      "ms": 305,
+      "tokens_in": 877,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 100}",
+      "ms": 304,
+      "tokens_in": 877,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1009, delivery not delivered:\n- 1 x Veg thali, Rs 220 each\nOrder total: Rs 220\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: The rider never showed up.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 3932,
+      "tokens_in": 849,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 327,
+      "tokens_in": 849,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 304,
+      "tokens_in": 849,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 302,
+      "tokens_in": 849,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 220}",
+      "ms": 315,
+      "tokens_in": 849,
+      "tokens_out": 7
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 30 | format none | system none | Rules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n\nReply with JSON only, like {\"refund\": 120}. No other text.\n\nOrder FD-1010, delivery on time:\n- 3 x Samosa, Rs 30 each\n- 2 x Masala chai, Rs 30 each\nOrder total: Rs 150\n\nToday's menu:\n- Chicken biryani: Rs 270\n- Mutton biryani: Rs 420\n- Veg thali: Rs 220\n- Paneer butter masala: Rs 280\n- Dal makhani: Rs 230\n- Chicken 65: Rs 280\n- Masala dosa: Rs 220\n- Paneer wrap: Rs 320\n- Jeera rice: Rs 120\n- Butter naan: Rs 50\n- Raita: Rs 60\n- Fries: Rs 150\n- Samosa: Rs 30\n- Gulab jamun: Rs 45\n- Sweet lassi: Rs 130\n- Mango lassi: Rs 80\n- Masala chai: Rs 30\n- Cold coffee: Rs 250\n- Soft drink: Rs 50\n\nRefund and support policy (version 7, updated 1 December)\n1. Who this applies to. This policy applies to every order placed through the app, in every city we serve.\n2. Missing items. If an item the customer paid for is not in the bag, we refund the price the customer paid for it.\n3. Wrong items. If the customer received a different item from the one they ordered, we refund the price of the item\n   they ordered. They may keep the wrong item.\n4. Wrong order. If the whole order belongs to someone else, we refund the whole order.\n5. Late delivery. Late delivery is not refunded. Customers whose order is more than 30 minutes late get a Rs 50 coupon\n   for their next order. The coupon is issued separately and is not part of the refund.\n6. Cold food. Cold food is not refunded. Support may offer a coupon.\n7. Quality complaints. Complaints about taste, spice level or portion size are passed to the restaurant and are not\n   refunded by support.\n8. Payment method. Refunds go back to the payment method used for the order within 5 to 7 working days. Wallet refunds\n   are instant.\n9. Limits. A refund can never be more than the order total. Refunds above Rs 1,000 need a supervisor's approval.\n10. Abuse. Accounts with more than 5 refund requests in 30 days are reviewed by the trust and safety team.\n11. Coupons. Coupons cannot be exchanged for cash and expire after 30 days.\n12. Delivery partner conduct. Complaints about a delivery partner's behaviour are passed to the delivery team.\n13. Packaging. Spilled or damaged packaging is treated as a missing item if the food cannot be eaten.\n14. Restaurant closures. If a restaurant cancels an order, the customer gets a full refund automatically.\n15. Taxes and fees. Delivery fees and packaging charges are refunded only when the whole order is refunded.\n\nThe customer's last five orders:\n- FD-0931: 1 x Chicken biryani Rs 240 each, 1 x Sweet lassi Rs 110 each\n- FD-0954: 2 x Butter naan Rs 45 each, 1 x Paneer butter masala Rs 260 each\n- FD-0968: 1 x Paneer wrap Rs 280 each, 2 x Samosa Rs 25 each\n- FD-0977: 1 x Mango lassi Rs 75 each, 1 x Veg thali Rs 200 each, 1 x Fries Rs 140 each\n- FD-0989: 3 x Masala chai Rs 25 each, 1 x Masala dosa Rs 200 each\n\nCustomer message: Two of my samosas were not in the bag.\nHow much should we refund?": [
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 3941,
+      "tokens_in": 866,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 316,
+      "tokens_in": 866,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 309,
+      "tokens_in": 866,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 306,
+      "tokens_in": 866,
+      "tokens_out": 7
+    },
+    {
+      "answer": "{\"refund\": 60}",
+      "ms": 303,
+      "tokens_in": 866,
+      "tokens_out": 7
+    }
+  ]
+}
