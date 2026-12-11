@@ -36,6 +36,13 @@ L1/
     walkthroughs/
     lab/                         the context lab (Sat 12 Dec, after lunch): a starter project and the change log
     use-cases.md
+  M05-ai-application-architecture/      <- Session 4 (Sat 12 Dec, late afternoon): the layers of an AI app
+    README.md
+    examples/
+    walkthroughs/
+    lab/                         the architecture read (Weakest Link): the one-page design and the worksheet
+    use-cases.md
+  L1-recap-and-whats-next.md     <- the end of L1: recap, Gate 1 revision, what's in L2 and what you need for it
 ```
 
 Each module has its own `README.md`. Open it first: it lists every activity, example and lab in the order you meet

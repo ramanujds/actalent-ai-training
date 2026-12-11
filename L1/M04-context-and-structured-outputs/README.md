@@ -169,5 +169,5 @@ You get a refund helper whose every answer the refund service rejects. You choos
 a check, until at least 85% of its answers are right and none are rejected. The brief is in
 [lab/README.md](lab/README.md). The [use cases](use-cases.md) describe the jobs.
 
-Next: M5 AI application architecture: the layers (prompt, context, model, and the code around them), and where time,
-cost and failures pile up.
+Next: [M5 AI application architecture](../M05-ai-application-architecture/README.md): the layers (prompt, context,
+model, and the code around them), and where time, cost and failures pile up.

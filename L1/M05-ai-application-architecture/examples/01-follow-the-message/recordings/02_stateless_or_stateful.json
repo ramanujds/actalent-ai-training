@@ -1,0 +1,258 @@
+{
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [] | My biryani never arrived.": [
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 707,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 720,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 758,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 717,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 720,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 717,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 623,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 619,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 643,
+      "tokens_in": 178,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 250, \"reason\": \"missing_item\"}",
+      "ms": 633,
+      "tokens_in": 178,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [] | The raita was missing too. What is my total refund now?": [
+    {
+      "answer": "{\"refund\": 410, \"reason\": \"missing_item\"}",
+      "ms": 715,
+      "tokens_in": 186,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 340, \"reason\": \"missing_item\"}",
+      "ms": 735,
+      "tokens_in": 186,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 290, \"reason\": \"missing_item\"}",
+      "ms": 720,
+      "tokens_in": 186,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 400, \"reason\": \"missing_item\"}",
+      "ms": 715,
+      "tokens_in": 186,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 726,
+      "tokens_in": 186,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [] | Sorry, one gulab jamun was also missing. What is the total now?": [
+    {
+      "answer": "{\"refund\": 45, \"reason\": \"missing_item\"}",
+      "ms": 742,
+      "tokens_in": 188,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 45, \"reason\": \"missing_item\"}",
+      "ms": 719,
+      "tokens_in": 188,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 90, \"reason\": \"missing_item\"}",
+      "ms": 733,
+      "tokens_in": 188,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"missing_item\"}",
+      "ms": 712,
+      "tokens_in": 188,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 15, \"reason\": \"missing_item\"}",
+      "ms": 746,
+      "tokens_in": 188,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [] | Thanks. What is the final amount you will refund?": [
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"late_or_cold\"}",
+      "ms": 807,
+      "tokens_in": 182,
+      "tokens_out": 16
+    },
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"late_or_cold\"}",
+      "ms": 931,
+      "tokens_in": 182,
+      "tokens_out": 16
+    },
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"late_or_cold\"}",
+      "ms": 824,
+      "tokens_in": 182,
+      "tokens_out": 16
+    },
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"late_or_cold\"}",
+      "ms": 808,
+      "tokens_in": 182,
+      "tokens_out": 16
+    },
+    {
+      "answer": "{\"refund\": 0, \"reason\": \"late_or_cold\"}",
+      "ms": 818,
+      "tokens_in": 182,
+      "tokens_out": 16
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [{\"role\": \"user\", \"content\": \"My biryani never arrived.\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 250, \\\"reason\\\": \\\"missing_item\\\"}\"}] | The raita was missing too. What is my total refund now?": [
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 736,
+      "tokens_in": 216,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 713,
+      "tokens_in": 216,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 718,
+      "tokens_in": 216,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 715,
+      "tokens_in": 216,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 745,
+      "tokens_in": 216,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [{\"role\": \"user\", \"content\": \"My biryani never arrived.\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 250, \\\"reason\\\": \\\"missing_item\\\"}\"}, {\"role\": \"user\", \"content\": \"The raita was missing too. What is my total refund now?\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 310, \\\"reason\\\": \\\"missing_item\\\"}\"}] | Sorry, one gulab jamun was also missing. What is the total now?": [
+    {
+      "answer": "{\"refund\": 395, \"reason\": \"missing_item\"}",
+      "ms": 736,
+      "tokens_in": 256,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 395, \"reason\": \"missing_item\"}",
+      "ms": 716,
+      "tokens_in": 256,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 716,
+      "tokens_in": 256,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 395, \"reason\": \"missing_item\"}",
+      "ms": 717,
+      "tokens_in": 256,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 395, \"reason\": \"missing_item\"}",
+      "ms": 718,
+      "tokens_in": 256,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [{\"role\": \"user\", \"content\": \"My biryani never arrived.\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 250, \\\"reason\\\": \\\"missing_item\\\"}\"}, {\"role\": \"user\", \"content\": \"The raita was missing too. What is my total refund now?\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 310, \\\"reason\\\": \\\"missing_item\\\"}\"}, {\"role\": \"user\", \"content\": \"Sorry, one gulab jamun was also missing. What is the total now?\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 395, \\\"reason\\\": \\\"missing_item\\\"}\"}] | Thanks. What is the final amount you will refund?": [
+    {
+      "answer": "{\"refund\": 400, \"reason\": \"missing_item\"}",
+      "ms": 728,
+      "tokens_in": 290,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 400, \"reason\": \"missing_item\"}",
+      "ms": 718,
+      "tokens_in": 290,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 400, \"reason\": \"missing_item\"}",
+      "ms": 723,
+      "tokens_in": 290,
+      "tokens_out": 14
+    },
+    {
+      "answer": "{\"refund\": 400, \"reason\": \"missing_item\"}",
+      "ms": 722,
+      "tokens_in": 290,
+      "tokens_out": 14
+    }
+  ],
+  "llama3.1:8b | temperature default | context default | max 60 | format schema {\"additionalProperties\": false, \"properties\": {\"reason\": {\"enum\": [\"missing_item\", \"wrong_item\", \"late_or_cold\"], \"type\": \"string\"}, \"refund\": {\"type\": \"integer\"}}, \"required\": [\"refund\", \"reason\"], \"type\": \"object\"} | system You suggest refunds for a food delivery app.\n\nRules:\n- Refund the price of items that are missing or wrong.\n- Late or cold food gets no refund.\n- Never refund more than the order total.\n- The refund is the total for everything the customer has reported in this conversation.\n\nReply with JSON only, like {\"refund\": 120, \"reason\": \"missing_item\"}. The reason is one of: missing_item, wrong_item, late_or_cold. No other text.\n\nOrder FD-1001, delivery on time:\n- 1 x Chicken biryani, Rs 250 each\n- 1 x Raita, Rs 60 each\n- 2 x Gulab jamun, Rs 45 each\nOrder total: Rs 400 | history [{\"role\": \"user\", \"content\": \"My biryani never arrived.\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 250, \\\"reason\\\": \\\"missing_item\\\"}\"}, {\"role\": \"user\", \"content\": \"The raita was missing too. What is my total refund now?\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 310, \\\"reason\\\": \\\"missing_item\\\"}\"}, {\"role\": \"user\", \"content\": \"Sorry, one gulab jamun was also missing. What is the total now?\"}, {\"role\": \"assistant\", \"content\": \"{\\\"refund\\\": 310, \\\"reason\\\": \\\"missing_item\\\"}\"}] | Thanks. What is the final amount you will refund?": [
+    {
+      "answer": "{\"refund\": 310, \"reason\": \"missing_item\"}",
+      "ms": 716,
+      "tokens_in": 290,
+      "tokens_out": 14
+    }
+  ]
+}
