@@ -24,6 +24,10 @@ We follow complaints through the M4 helper with a stopwatch and a taxi meter:
 >
 > **Session notes:** [session-notes/architecture.md](session-notes/architecture.md) are the notes shown in class, with
 > a quiz for each topic.
+>
+> **Additional session:** [session-notes/testing-an-ai-app.md](session-notes/testing-an-ai-app.md) is an overview of
+> evaluating AI applications and agents: how it differs from testing software, ML models and LLMs, and a map of the
+> popular approaches.
 
 ## The four layers
 
